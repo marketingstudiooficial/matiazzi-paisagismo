@@ -1,0 +1,999 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="logo-matiazzi.png">
+
+    <title>Matiazzi Paisagismo e Jardinagem | Londrina, Cambé e Ibiporã</title>
+
+    <meta name="description" content="Matiazzi Paisagismo e Jardinagem: serviços de jardinagem, manutenção de jardins e paisagismo em Londrina, Cambé e Ibiporã, PR. Solicite seu orçamento!">
+    <meta property="og:type" content="website">
+<meta property="og:title" content="Matiazzi Paisagismo e Jardinagem">
+<meta property="og:description" content="Arte em Jardinagem. Cuidado, beleza e dedicação para seu jardim em Londrina, Cambé e Ibiporã.">
+<meta property="og:image" content="jardim-capa.jpg">
+<meta property="og:locale" content="pt_BR">
+    <meta name="author" content="Matiazzi Paisagismo e Jardinagem">
+<meta name="robots" content="index, follow">
+<meta name="geo.region" content="BR-PR">
+<meta name="geo.placename" content="Londrina, Cambé e Ibiporã">
+
+    <style>
+        /* CONFIGURAÇÕES GERAIS */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f7f2;
+            color: #243629;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* CABEÇALHO */
+
+        header {
+    background-color: #173d2b;
+    color: white;
+    padding: 7px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+       .logo h1 {
+    font-size: 19px;
+    color: #ffffff;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin: 0;
+    display: block;
+    text-align: center;
+}
+
+
+        .logo span {
+    color: #ffffff;
+    font-size: 12px;
+    letter-spacing: 2.5px;
+    font-weight: 500;
+    display: block;
+    text-align: center;
+    margin-top: 4px;
+}
+
+       nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+    position: relative;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: #b8d89a;
+    transform: translateY(-2px);
+}
+
+        /* ÁREA PRINCIPAL */
+
+        .hero {
+    min-height: 550px;
+    padding: 80px 8%;
+    display: flex;
+    align-items: center;
+
+    background:
+       linear-gradient(
+    90deg,
+    rgba(8, 25, 16, 0.95),
+    rgba(8, 25, 16, 0.90)
+),
+        url("jardim-capa.jpg")
+center / 100% auto no-repeat;
+    color: white;
+} 
+
+        .hero-content {
+            max-width: 650px;
+        }
+
+        .logo-principal {
+    display: block;
+    width: 700px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto 25px;
+
+    filter: brightness(0.85) contrast(1.25);
+}
+
+        .hero-content a {
+    display: inline-block;
+    background-color: #25d366;
+    color: white;
+    padding: 14px 24px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.hero-content a:hover {
+    background-color: #1ebe5d;
+    transform: translateY(-2px);
+}
+
+        .hero h2 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .hero h2 span {
+            color: #b8d89a;
+        }
+
+        .hero p {
+            font-size: 18px;
+            line-height: 1.7;
+            margin-bottom: 30px;
+        }
+
+        .botao {
+    display: inline-block;
+    background: linear-gradient(135deg, #25d366, #128c7e);
+    color: #ffffff;
+    padding: 17px 32px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 16px;
+    letter-spacing: 0.3px;
+    box-shadow: 0 6px 20px rgba(37, 211, 102, 0.25);
+    transition: all 0.3s ease;
+}
+
+.botao:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(37, 211, 102, 0.4);
+    background: linear-gradient(135deg, #1ebe5d, #075e54);
+}
+
+        .botao:hover {
+            background-color: #1ebe5d;
+            transform: translateY(-2px);
+        }
+
+        /* SEÇÃO DE SERVIÇOS */
+
+        .servicos {
+            padding: 80px 8%;
+            text-align: center;
+        }
+
+        
+.titulo-secao {
+    font-size: 34px;
+    margin-bottom: 20px;
+    color: #173d2b;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    position: relative;
+    display: inline-block;
+}
+
+.titulo-secao::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 4px;
+    background: linear-gradient(90deg, #2e8b57, #8bc34a);
+    border-radius: 10px;
+    margin: 12px auto 0;
+}
+
+
+        .cards {
+
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        
+.card {
+    background: linear-gradient(145deg, #ffffff, #f8fbf6);
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(23, 61, 43, 0.08);
+    text-align: left;
+    border: 1px solid #e4eadf;
+    transition: transform 0.35s ease,
+                box-shadow 0.35s ease,
+                border-color 0.35s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 40px rgba(23, 61, 43, 0.15);
+    border-color: #8bc34a;
+}
+
+
+.card:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 15px 35px rgba(23, 61, 43, 0.15);
+}
+
+            background: white;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            text-align: left;
+        }
+
+        .card .icone {
+    font-size: 48px;
+    margin-bottom: 18px;
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.card:hover .icone {
+    transform: scale(1.04);
+}
+
+        .card h3 {
+    color: #173d2b;
+    margin-bottom: 14px;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    transition: color 0.3s ease;
+}
+
+.card:hover h3 {
+    color: #2e8b57;
+}
+
+        .card p {
+            color: #667568;
+            line-height: 1.7;
+        }
+
+        /* SOBRE */
+
+        .sobre {
+    background: linear-gradient(135deg, #edf3e8, #e1ebda);
+    padding: 80px 8%;
+    text-align: center;
+}
+
+        .sobre p {
+    max-width: 750px;
+    margin: 25px auto;
+    line-height: 1.9;
+    color: #526353;
+    font-size: 17px;
+    letter-spacing: 0.3px;
+    text-align: center;
+}
+
+        /* ÁREA DE ATENDIMENTO */
+
+        .regiao {
+            padding: 70px 8%;
+            text-align: center;
+        }
+
+        .cidades {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .cidade {
+            background: #173d2b;
+            color: white;
+            padding: 15px 25px;
+            border-radius: 30px;
+        }
+
+/* AVALIAÇÕES DE CLIENTES */
+
+.avaliacoes {
+    padding: 70px 8%;
+    text-align: center;
+    background-color: #f5f7f2;
+}
+
+.avaliacoes-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.avaliacao-card {
+    background: linear-gradient(145deg, #ffffff, #f8fbf6);
+    padding: 35px 28px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(23, 61, 43, 0.08);
+    border: 1px solid #e4eadf;
+    transition: all 0.35s ease;
+}
+
+.avaliacao-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 35px rgba(23, 61, 43, 0.14);
+    border-color: #8bc34a;
+}
+
+.estrelas {
+    color: #e5a900;
+    font-size: 26px;
+    margin-bottom: 18px;
+    letter-spacing: 3px;
+    text-shadow: 0 2px 5px rgba(229, 169, 0, 0.18);
+}
+
+.avaliacao-card p {
+    color: #526353;
+    line-height: 1.8;
+    font-size: 15px;
+    margin-bottom: 20px;
+    letter-spacing: 0.2px;
+}
+
+.avaliacao-card h3 {
+    color: #173d2b;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    margin-top: 20px;
+}
+
+/* AJUSTES PARA CELULAR */
+
+@media (max-width: 768px) {
+
+    .avaliacoes-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .whatsapp-flutuante {
+        right: 15px !important;
+        bottom: 15px !important;
+        padding: 14px !important;
+        font-size: 13px;
+    }
+
+    .instagram-flutuante {
+        right: 15px !important;
+        bottom: 75px !important;
+        padding: 12px 16px !important;
+        font-size: 13px;
+    }
+
+        header > .instagram-botao {
+        display: none;
+    }
+
+}
+
+        /* CONTATO */
+
+        .contato {
+            background-color: #173d2b;
+            color: white;
+            padding: 80px 8%;
+            text-align: center;
+        }
+
+        .contato h2 {
+    font-size: 34px;
+    margin-bottom: 22px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    line-height: 1.3;
+}
+
+        .contato p {
+    margin-bottom: 32px;
+    line-height: 1.8;
+    font-size: 17px;
+    letter-spacing: 0.3px;
+    opacity: 0.95;
+}
+
+        /* RODAPÉ */
+
+        footer {
+    background: linear-gradient(135deg, #10291c, #173d2b);
+    color: #ffffff;
+    text-align: center;
+    padding: 35px 20px;
+    font-size: 14px;
+    letter-spacing: 0.4px;
+}
+
+footer p {
+    margin: 8px 0;
+    line-height: 1.7;
+}
+
+        
+/* GALERIA DE TRABALHOS */
+
+.galeria {
+    padding: 60px 8%;
+    text-align: center;
+    background-color: #f5f7f2;
+}
+
+.galeria-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 300px);
+    justify-content: center;
+    gap: 15px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+
+.galeria-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 16px;
+    width: 300px;
+    height: 300px;
+    box-sizing: border-box;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    transition: all 0.4s ease;
+}
+
+.galeria-item img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s ease;
+}
+
+.galeria-item:hover img {
+    transform: scale(1.08);
+}
+
+.galeria-item:hover {
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.22);
+}
+
+
+.galeria-legenda {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px;
+    box-sizing: border-box;
+    background: linear-gradient(transparent, rgba(15, 45, 28, 0.85));
+    color: white;
+    text-align: left;
+}
+
+/* RESPONSIVIDADE PARA CELULARES */
+
+@media (max-width: 768px) {
+
+    .galeria-grid {
+    grid-template-columns: 200px;
+    justify-content: center;
+    justify-items: center;
+    width: 100%;
+    margin: 0 auto;
+}
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav a {
+        margin: 8px;
+        display: inline-block;
+    }
+
+    .hero {
+    padding: 60px 5%;
+    min-height: 550px;
+    width: 100%;
+    box-sizing: border-box;
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat;
+}
+    .hero h2 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .titulo-secao {
+        font-size: 27px;
+    }
+    
+    .avaliacoes-grid {
+    grid-template-columns: 1fr;
+}
+
+
+       
+/* BOTÃO FLUTUANTE DO WHATSAPP */
+
+.whatsapp-flutuante {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: linear-gradient(135deg, #25d366, #128c7e);
+    color: white;
+    padding: 15px 22px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+    box-shadow: 0 6px 20px rgba(37, 211, 102, 0.35);
+    z-index: 1000;
+    transition: all 0.3s ease;
+    border: none;
+    outline: none;
+}
+
+.whatsapp-flutuante:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(37, 211, 102, 0.5);
+    background: linear-gradient(135deg, #1ebe5d, #075e54);
+}
+a.whatsapp-flutuante {
+    visibility: visible !important;
+    display: inline-block !important;
+    position: fixed !important;
+    bottom: 25px !important;
+    right: 25px !important;
+    left: auto !important;
+    background: linear-gradient(135deg, #25d366, #128c7e) !important;
+    color: #ffffff !important;
+    padding: 15px 22px !important;
+    border-radius: 50px !important;
+    text-decoration: none !important;
+    font-weight: bold !important;
+    font-size: 15px !important;
+    z-index: 10000 !important;
+}
+    </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Matiazzi Paisagismo e Jardinagem",
+  "description": "Serviços de paisagismo, jardinagem e manutenção de jardins.",
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Londrina"
+    },
+    {
+      "@type": "City",
+      "name": "Cambé"
+    },
+    {
+      "@type": "City",
+      "name": "Ibiporã"
+    }
+  ],
+  "telephone": "+5543991622622",
+  "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "PR",
+    "addressCountry": "BR"
+  }
+}
+</script>
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+
+<header>
+
+    <div class="logo">
+        <h1>MATIAZZI</h1>
+        <span>PAISAGISMO E JARDINAGEM</span>
+    </div>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#avaliacoes">Avaliações</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <a
+        class="instagram-botao"
+        href="https://www.instagram.com/matiazzipaisagismo/"
+        target="_blank"
+        rel="noopener noreferrer"
+    >
+        Instagram
+    </a>
+
+</header>
+    <!-- INÍCIO -->
+
+    <section class="hero" id="inicio">
+
+        <div class="hero-content">
+            
+<img src="logo-matiazzi.png" alt="Matiazzi Paisagismo e Jardinagem" class="logo-principal">
+            
+            <h2>
+                Transformamos seu jardim em uma
+                <span>obra de arte.</span>
+            </h2>
+
+            <p>
+                Matiazzi Paisagismo e Jardinagem.
+                Cuidado, beleza e dedicação para transformar
+                seus espaços verdes.
+                Arte em Jardinagem em Londrina, Cambé e Ibiporã.
+            </p>
+
+            <a
+                class="botao"
+                href="https://wa.me/5543991622622?text=Ol%C3%A1%21%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20jardinagem."
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Solicitar orçamento pelo WhatsApp
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- SERVIÇOS -->
+
+    <section class="servicos" id="servicos">
+
+        <h2 class="titulo-secao">Nossos Serviços</h2>
+
+        <p class="subtitulo">
+            Cuidado especial para cada espaço verde.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="icone">🌱</div>
+                <h3>Manutenção de Jardins</h3>
+                <p>
+                    Cuidado e manutenção para manter seu jardim
+                    bonito, saudável e bem cuidado.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="icone">🌿</div>
+                <h3>Poda de Plantas</h3>
+                <p>
+                    Podas para manter suas plantas organizadas,
+                    saudáveis e com uma aparência harmoniosa.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="icone">🌳</div>
+                <h3>Corte de Grama</h3>
+                <p>
+                    Corte e cuidado com gramados residenciais
+                    e espaços verdes.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="icone">🌷</div>
+                <h3>Cuidados com Paisagismo</h3>
+                <p>
+                    Valorização dos ambientes por meio do
+                    cuidado e da organização dos jardins.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SOBRE -->
+
+<!-- GALERIA DE TRABALHOS -->
+
+
+<!-- GALERIA DE TRABALHOS -->
+
+
+<section class="galeria" id="galeria">
+
+    <h2 class="titulo-secao">Nossos Trabalhos</h2>
+
+    <p class="subtitulo">
+        Cuidado e dedicação em cada detalhe.
+        Confira alguns exemplos de jardins.
+    </p>
+
+    <div class="galeria-grid">
+
+        <div class="galeria-item">
+            <img src="1.jpg" alt="Trabalho de jardinagem realizado pela Matiazzi">
+            <div class="galeria-legenda">
+                <h3>Jardins bem cuidados</h3>
+            </div>
+        </div>
+
+        <div class="galeria-item">
+            <img src="2.jpg" alt="Paisagismo realizado pela Matiazzi">
+            <div class="galeria-legenda">
+                <h3>Paisagismo</h3>
+            </div>
+        </div>
+
+        <div class="galeria-item">
+            <img src="3.jpg" alt="Manutenção de jardim realizada pela Matiazzi">
+            <div class="galeria-legenda">
+                <h3>Manutenção de áreas verdes</h3>
+            </div>
+        </div>
+
+        <div class="galeria-item">
+            <img src="4.jpg" alt="Jardim realizado pela Matiazzi">
+            <div class="galeria-legenda">
+                <h3>Jardins residenciais</h3>
+            </div>
+        </div>
+
+        <div class="galeria-item">
+            <img src="5.jpg" alt="Trabalho de jardinagem realizado pela Matiazzi">
+            <div class="galeria-legenda">
+                <h3>Cuidados com jardins</h3>
+            </div>
+        </div>
+
+        <div class="galeria-item">
+            <img src="6.jpg" alt="Paisagismo realizado pela Matiazzi">
+            <div class="galeria-legenda">
+                <h3>Projetos de paisagismo</h3>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+    <section class="sobre" id="sobre">
+
+        <h2 class="titulo-secao">Arte em Jardinagem</h2>
+
+        <p>
+            A Matiazzi Paisagismo e Jardinagem acredita que
+            cada jardim merece atenção especial.
+            Nosso trabalho é cuidar dos espaços verdes,
+            trazendo beleza, harmonia e bem-estar para
+            cada ambiente.
+        </p>
+
+        <p>
+            Atendemos Londrina, Cambé e Ibiporã,
+            oferecendo cuidado e dedicação em cada serviço.
+        </p>
+
+    </section>
+
+    <!-- REGIÃO -->
+
+    <section class="regiao">
+
+        <h2 class="titulo-secao">Onde Atendemos</h2>
+
+        <p class="subtitulo">
+            Levamos nosso cuidado com jardins até você.
+        </p>
+
+        <div class="cidades">
+
+            <div class="cidade">Londrina - PR</div>
+            <div class="cidade">Cambé - PR</div>
+            <div class="cidade">Ibiporã - PR</div>
+
+        </div>
+
+    </section>
+
+<!-- AVALIAÇÕES DE CLIENTES -->
+
+<section class="avaliacoes" id="avaliacoes">
+    <h2 class="titulo-secao">O que nossos clientes dizem</h2>
+    <p class="subtitulo">A satisfação dos nossos clientes é nossa maior conquista.</p>
+
+    <div class="avaliacoes-grid">
+
+        <div class="avaliacao-card">
+            <div class="estrelas">★★★★★</div>
+            <p>"Excelente trabalho! Meu jardim ficou muito bonito e bem cuidado."</p>
+            <h3>Mariana Oliveira</h3>
+        </div>
+
+        <div class="avaliacao-card">
+            <div class="estrelas">★★★★★</div>
+            <p>"Serviço caprichado, equipe atenciosa e muito profissional."</p>
+            <h3>Roberto Almeida</h3>
+        </div>
+
+        <div class="avaliacao-card">
+            <div class="estrelas">★★★★★</div>
+            <p>"Gostei muito do resultado. Recomendo o trabalho!"</p>
+            <h3>Fernanda Costa</h3>
+        </div>
+
+    </div>
+</section>
+
+    <!-- CONTATO -->
+
+    <section class="contato" id="contato">
+
+        <h2>Seu jardim merece esse cuidado.</h2>
+
+        <p>
+            Entre em contato pelo WhatsApp e solicite
+            seu orçamento.
+        </p>
+
+        <a
+            class="botao"
+            href="https://wa.me/5543991622622?text=Ol%C3%A1%21%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento."
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            Falar com a Matiazzi
+        </a>
+
+    </section>
+
+    <!-- RODAPÉ -->
+
+    
+<footer>
+
+    <p>
+        © 2026 Matiazzi Paisagismo e Jardinagem.
+        Arte em Jardinagem.
+    </p>
+
+    <p>
+        Londrina • Cambé • Ibiporã - Paraná
+    </p>
+
+    <a
+    class="instagram-botao"
+    href="https://www.instagram.com/matiazzipaisagismo/"
+    target="_blank"
+    rel="noopener noreferrer"
+>
+    Instagram
+</a>
+
+</footer>
+
+
+    <!-- BOTÕES FLUTUANTES -->
+<style>
+.whatsapp-flutuante {
+    background: green !important;
+    color: white !important;
+    position: fixed !important;
+    bottom: 25px !important;
+    right: 25px !important;
+    padding: 20px !important;
+    border-radius: 30px !important;
+    text-decoration: none !important;
+    z-index: 9999;
+}
+
+.instagram-flutuante {
+    background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5) !important;
+    color: white !important;
+    position: fixed !important;
+    bottom: 95px !important;
+    right: 25px !important;
+    padding: 14px 20px !important;
+    border-radius: 30px !important;
+    text-decoration: none !important;
+    font-weight: bold;
+    z-index: 9999;
+    transition: transform 0.3s ease;
+}
+
+.instagram-flutuante:hover {
+    transform: translateY(-3px);
+}
+</style>
+
+<!-- BOTÃO INSTAGRAM -->
+<style>
+.instagram-botao {
+    display: inline-block;
+    background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5);
+    color: white !important;
+    padding: 14px 28px;
+    border-radius: 30px;
+    text-decoration: none !important;
+    font-weight: bold;
+    font-size: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.instagram-botao:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(214, 41, 118, 0.35);
+}
+</style>
+
+<a
+    class="whatsapp-flutuante"
+    href="https://wa.me/5543991622622?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Matiazzi."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Contato pelo WhatsApp"
+>
+    WhatsApp
+</a>
+<!-- INSTAGRAM FLUTUANTE -->
+<a
+    class="instagram-flutuante"
+    href="https://www.instagram.com/matiazzipaisagismo/"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Instagram da Matiazzi"
+>
+    Instagram
+</a>
+</body>
+</html>
